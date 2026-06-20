@@ -1,0 +1,15 @@
+Billing Policy
+
+Billing disputes require human review.
+
+Duplicate charges:
+
+* Verify transaction history.
+* Contact billing support.
+
+Refund requests:
+
+* Eligible within 30 days.
+* Subject to verification.
+
+Sensitive billing issues are escalated automatically.

@@ -1,0 +1,13 @@
+Account Lockout Guide
+
+Accounts are locked after 5 failed login attempts.
+
+Resolution:
+
+1. Wait 30 minutes.
+2. Reset password.
+3. Retry login.
+
+If lockout continues, contact support.
+
+Account access issues may require identity verification.
